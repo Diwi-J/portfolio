@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Divan Joubert | Frontend Developer</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display+SC:wght@400;700&family=Playfair+Display:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/animation.css" />
+  </head>
+  <body>
+    <!-- NAVIGATION INJECTED BY JS -->
+    <div id="nav-placeholder"></div>
+
+    <!-- MAIN CONTENT -->
+    <main>
+      <!-- HERO SECTION -->
+      <section class="hero">
+        <div class="container">
+          <h1 class="hero__heading animate">Divan Joubert</h1>
+          <p class="hero__tagline animate">
+            Frontend Developer. Clean code. Purposeful design.
+          </p>
+          <div class="hero__ctas">
+            <a href="#featured-projects" class="btn btn--filled">View Work</a>
+            <a href="pages/contact.html" class="btn btn--outlined">Contact</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- FEATURED PROJECTS -->
+      <section class="featured-projects" id="featured-projects">
+        <div class="container">
+          <h2 class="section__heading">Featured Projects</h2>
+          <div class="projects__grid">
+            <div class="project-card animate">
+              <img
+                src="assets/images/project1.jpg"
+                alt="Project One screenshot"
+                class="project-card__image"
+              />
+              <div class="project-card__body">
+                <span class="project-card__tag">Web App</span>
+                <h3 class="project-card__title">DID Global Cinema</h3>
+                <a
+                  href="pages/project-detail.html?id=0"
+                  class="project-card__link"
+                  >View Case Study →</a
+                >
+              </div>
+            </div>
+
+            <div class="project-card animate">
+              <img
+                src="assets/images/project2.jpg"
+                alt="Project Two screenshot"
+                class="project-card__image"
+              />
+              <div class="project-card__body">
+                <span class="project-card__tag">Landing Page</span>
+                <h3 class="project-card__title">DialWeb Agency</h3>
+                <a
+                  href="pages/project-detail.html?id=1l"
+                  class="project-card__link"
+                  >View Case Study →</a
+                >
+              </div>
+            </div>
+          </div>
+          <div class="featured-projects__cta">
+            <a href="pages/projects.html" class="btn btn--outlined"
+              >View All Projects</a
+            >
+          </div>
+        </div>
+      </section>
+
+      <!-- SKILLS SNAPSHOT -->
+      <section class="skills-snapshot">
+        <div class="container">
+          <h2 class="section__heading">Skills</h2>
+          <div class="skills__pills animate">
+            <span class="pill">HTML</span>
+            <span class="pill">CSS</span>
+            <span class="pill">JavaScript</span>
+            <span class="pill">Git</span>
+            <span class="pill">Figma</span>
+            <span class="pill">Python</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ABOUT TEASER -->
+      <section class="about-teaser">
+        <div class="container">
+          <h2 class="section__heading">About Me</h2>
+          <p class="about-teaser__bio animate">
+            I am a third-year Frontend Web Development student with a passion
+            for building clean, purposeful digital experiences. I care deeply
+            about the intersection of design and code.
+          </p>
+          <a href="pages/about.html" class="btn btn--outlined">More About Me</a>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="container">
+        <p class="footer__copy">&copy; 2026 Divan Joubert</p>
+        <div class="footer__links">
+          <a href="https://github.com" target="_blank">GitHub</a>
+          <a href="https://linkedin.com" target="_blank">LinkedIn</a>
+          <a href="mailto:2589474@Students.wits.co.za">Email</a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- SCRIPTS -->
+    <script src="js/nav.js"></script>
+    <script src="js/scroll.js"></script>
+    <script src="js/smoothscroll.js"></script>
+  </body>
+</html>

@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Projects | Divan Joubert</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display+SC:wght@400;700&family=Playfair+Display:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/animation.css" />
+  </head>
+  <body>
+    <!-- NAV INJECTED BY JS -->
+    <div id="nav-placeholder"></div>
+
+    <main>
+      <!-- PAGE HEADER -->
+      <section class="page-header">
+        <div class="container">
+          <h1 class="page-header__heading">Projects</h1>
+          <p class="page-header__tagline">
+            A selection of work built with care and purpose.
+          </p>
+        </div>
+      </section>
+
+      <!-- FILTER BAR -->
+      <section class="project-filter">
+        <div class="container">
+          <div class="filter__bar">
+            <button class="filter__btn filter__btn--active" data-filter="all">
+              All
+            </button>
+            <button class="filter__btn" data-filter="web-app">Web App</button>
+            <button class="filter__btn" data-filter="landing-page">
+              Landing Page
+            </button>
+            <button class="filter__btn" data-filter="ui-concept">
+              UI Concept
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- PROJECT CARD GRID -->
+      <section class="projects-grid">
+        <div class="container">
+          <div class="projects__grid">
+            <div class="project-card animate" data-category="web-app">
+              <img
+                src="../assets/images/project1.jpg"
+                alt="Project One screenshot"
+                class="project-card__image"
+              />
+              <div class="project-card__body">
+                <span class="project-card__tag">Web App</span>
+                <h3 class="project-card__title">DID Global Cinema</h3>
+                <p class="project-card__description">
+                  A brief description of what this project does and the problem
+                  it solves.
+                </p>
+                <a href="project-detail.html?id=0" class="project-card__link"
+                  >View Case Study →</a
+                >
+              </div>
+            </div>
+
+            <div class="project-card animate" data-category="landing-page">
+              <img
+                src="../assets/images/project2.jpg"
+                alt="Project Two screenshot"
+                class="project-card__image"
+              />
+              <div class="project-card__body">
+                <span class="project-card__tag">Landing Page</span>
+                <h3 class="project-card__title">DialWeb Agency</h3>
+                <p class="project-card__description">
+                  A brief description of what this project does and the problem
+                  it solves.
+                </p>
+                <a href="project-detail.html?id=1" class="project-card__link"
+                  >View Case Study →</a
+                >
+              </div>
+            </div>
+
+            <div class="project-card animate" data-category="ui-concept">
+              <img
+                src="../assets/images/project3.jpg"
+                alt="Project Three screenshot"
+                class="project-card__image"
+              />
+              <div class="project-card__body">
+                <span class="project-card__tag">UI Concept</span>
+                <h3 class="project-card__title">Timeless Craft</h3>
+                <p class="project-card__description">
+                  A brief description of what this project does and the problem
+                  it solves.
+                </p>
+                <a href="project-detail.html?id=2" class="project-card__link"
+                  >View Case Study →</a
+                >
+              </div>
+            </div>
+
+            <div class="project-card animate" data-category="web-app">
+              <img
+                src="../assets/images/project4.jpg"
+                alt="Project Four screenshot"
+                class="project-card__image"
+              />
+              <div class="project-card__body">
+                <span class="project-card__tag">Web App</span>
+                <h3 class="project-card__title">Monolith Studio</h3>
+                <p class="project-card__description">
+                  A brief description of what this project does and the problem
+                  it solves.
+                </p>
+                <a href="project-detail.html?id=3" class="project-card__link"
+                  >View Case Study →</a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CTA STRIP -->
+      <section class="cta-strip">
+        <div class="container">
+          <p class="cta-strip__text">Like what you see? Let's talk.</p>
+          <a href="contact.html" class="btn btn--filled">Get In Touch</a>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="container">
+        <p class="footer__copy">&copy; 2026 Divan Joubert</p>
+        <div class="footer__links">
+          <a href="https://github.com" target="_blank">GitHub</a>
+          <a href="https://linkedin.com" target="_blank">LinkedIn</a>
+          <a href="mailto:2589474@Students.wits.co.za">Email</a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- SCRIPTS -->
+    <script src="../js/nav.js"></script>
+    <script src="../js/filter.js"></script>
+    <script src="../js/scroll.js"></script>
+  </body>
+</html>

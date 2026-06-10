@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Project Detail | Divan Joubert</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display+SC:wght@400;700&family=Playfair+Display:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/animation.css" />
+  </head>
+  <body>
+    <!-- NAV INJECTED BY JS -->
+    <div id="nav-placeholder"></div>
+
+    <main>
+      <!-- BREADCRUMB -->
+      <div class="breadcrumb">
+        <div class="container">
+          <a href="projects.html" class="breadcrumb__link"
+            >← Back to Projects</a
+          >
+        </div>
+      </div>
+
+      <!-- PROJECT HERO -->
+      <section class="project-hero">
+        <div class="container">
+          <h1 class="project-hero__title"></h1>
+          <p class="project-hero__description"></p>
+          <div class="project-hero__tags"></div>
+        </div>
+      </section>
+
+      <!-- FULL WIDTH SCREENSHOT -->
+      <div class="project-screenshot">
+        <div class="container">
+          <img
+            src="../assets/images/project1.jpg"
+            alt="Project One full screenshot"
+            class="project-screenshot__image"
+          />
+        </div>
+      </div>
+
+      <!-- CASE STUDY -->
+      <section class="case-study">
+        <div class="container case-study__grid">
+          <div class="case-study__section">
+            <h2 class="case-study__heading">The Problem</h2>
+            <p class="case-study__text"></p>
+          </div>
+
+          <div class="case-study__section">
+            <h2 class="case-study__heading">My Process</h2>
+            <p class="case-study__text"></p>
+          </div>
+
+          <div class="case-study__section">
+            <h2 class="case-study__heading">The Solution</h2>
+            <p class="case-study__text"></p>
+          </div>
+        </div>
+      </section>
+
+      <!-- GITHUB LINK -->
+      <div class="project-github">
+        <div class="container">
+          <a href="https://github.com" target="_blank" class="btn btn--outlined"
+            >View on GitHub</a
+          >
+        </div>
+      </div>
+
+      <!-- PAGINATION -->
+      <nav class="project-pagination">
+        <div class="container pagination__grid">
+          <a
+            href="project-detail.html"
+            class="pagination__link pagination__link--prev"
+          >
+            <span class="pagination__label">Previous Project</span>
+            <span class="pagination__title">← Project Title</span>
+          </a>
+          <a
+            href="project-detail.html"
+            class="pagination__link pagination__link--next"
+          >
+            <span class="pagination__label">Next Project</span>
+            <span class="pagination__title">Project Title →</span>
+          </a>
+        </div>
+      </nav>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="container">
+        <p class="footer__copy">&copy; 2026 Divan Joubert</p>
+        <div class="footer__links">
+          <a href="https://github.com" target="_blank">GitHub</a>
+          <a href="https://linkedin.com" target="_blank">LinkedIn</a>
+          <a href="mailto:2589474@Students.wits.co.za">Email</a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- SCRIPTS -->
+    <script src="../js/nav.js"></script>
+    <script src="../js/project-detail.js"></script>
+    <script src="../js/scroll.js"></script>
+  </body>
+</html>
