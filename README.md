@@ -6,7 +6,7 @@ A personal portfolio website built with vanilla HTML, CSS, and JavaScript.
 
 ## Live Preview
 
-> Add your live URL here once deployed (e.g. GitHub Pages)
+> (https://diwi-j.github.io/portfolio/)
 
 ---
 
@@ -71,7 +71,7 @@ portfolio/
 **Divan Joubert**
 
 - GitHub: [github.com/Diwi-J](https://github.com/Diwi-J)
-- Email: your@email.com
+- Email: dvnjoubert8@gmail.com
 
 ---
 
